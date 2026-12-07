@@ -76,7 +76,7 @@ export default async function ReaderPage({ params }: PageProps<"/read/[slug]">) 
 
       <div className="grid gap-8 lg:grid-cols-[1fr_260px]">
         <div className="space-y-6">
-          <figure id="cover" className="mx-auto max-w-[560px]">
+          <figure id="cover" className="mx-auto max-w-[760px]">
             <BookCover edition={book.edition} side="front" title={book.title} />
           </figure>
           {pages.map((p) => (
@@ -97,7 +97,7 @@ export default async function ReaderPage({ params }: PageProps<"/read/[slug]">) 
               )}
             </Fragment>
           ))}
-          <figure id="back-cover" className="mx-auto max-w-[560px]">
+          <figure id="back-cover" className="mx-auto max-w-[760px]">
             <BookCover edition={book.edition} side="back" title={book.title} />
           </figure>
         </div>
